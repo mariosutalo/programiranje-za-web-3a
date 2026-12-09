@@ -12,7 +12,7 @@
         // Napraviti polje za 10 bilo kojih prirodnih brojeva
         // Ispisati sve brojeve jedan po jedan u konzolu
         // primjer ispisa: broj je 2, broj je 5, 
-        const numbers = [2, 5, 6, 6, 9, 4, 5, 6, 8, 4,2, 5, 6, 6, 9, 4, 5, 6, 8, 4,2, 5, 6, 6, 9, 4, 5, 6, 8, 4,2, 5, 6, 6, 9, 4, 5, 6, 8, 4,2, 5, 6, 6, 9, 4, 5, 6, 8, 4,2, 5, 6, 6, 9, 4, 5, 6, 8, 4,]
+        const numbers = [2, 5, 6, 6, 9, 4, 5, 6, 8, 4, 2, 5, 6, 6, 9, 4, 5, 6, 8, 4, 2, 5, 6, 6, 9, 4, 5, 6, 8, 4, 2, 5, 6, 6, 9, 4, 5, 6, 8, 4, 2, 5, 6, 6, 9, 4, 5, 6, 8, 4, 2, 5, 6, 6, 9, 4, 5, 6, 8, 4,]
         console.log(`Broj je ${numbers[0]}`)
         console.log(`Broj je ${numbers[1]}`)
         console.log(`Broj je ${numbers[2]}`)
@@ -23,11 +23,54 @@
         console.log(`Broj je ${numbers[7]}`)
         console.log(`Broj je ${numbers[8]}`)
         console.log(`Broj je ${numbers[9]}`)
-        
+
         // Pravilno rješenje zadatka pomoću for petlje
         for (let index = 0; index < numbers.length; index++) {
             const number = numbers[index]
             console.log(`For loop verzija: broj je ${number}`)
+        }
+
+
+
+        // Napraviti polje phoneBrands u koje ćete spremiti 5 brandova telefona
+        // Pomoću for petlje ispisati brendove u konzolu
+        // Primjer ispisa: Naziv brenda je Apple
+
+        const phoneBrands = ["Apple", "Sony", "Motorola", "Xiaomi", "Redmi"]
+        for (let index = 0; index < phoneBrands.length; index++) {
+            const brand = phoneBrands[index];
+            console.log(`Naziv brenda je ${brand}`)
+        }
+
+        // Napraviti polje books koje sadrži nekolike knjige, svojstva knjige su:
+        // title, author, genre, numberOfPages
+        // Pomoću for petlje ispisati za svaku knjigu u konzolu:
+        // Primjer ispisa: Naziv knjige je Mali princ, autor je  Antoine de Saint-Exupéry,
+        // broj stranica je 120
+        const books = [
+            {
+                title: "Mali princ 1",
+                author: "Antoine de Saint-Exupéry",
+                genre: "Bajka",
+                numberOfPages: 120
+            },
+            {
+                title: "Mali princ 2",
+                author: "Antoine de Saint-Exupéry",
+                genre: "Bajka",
+                numberOfPages: 110
+            },
+            {
+                title: "Mali princ 3",
+                author: "Antoine de Saint-Exupéry",
+                genre: "Bajka",
+                numberOfPages: 130
+            },
+        ]
+
+        for (let index = 0; index < books.length; index++) {
+            const book = books[index];
+            console.log(`Naziv knjige je ${book.title}, autor je ${book.author}, broj stranica je ${book.numberOfPages}`)
         }
 
     </script>
